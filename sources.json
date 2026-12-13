@@ -1,33 +1,33 @@
 {
-  "version": "0.1.15",
-  "tag": "v0.1.15",
-  "rev": "4a68c84103da3859d8b363a009216590b1b795ed",
+  "version": "0.1.16",
+  "tag": "v0.1.16",
+  "rev": "64fe9a63cd58b36bf61ef950796c1a2f7fcfcbff",
   "cli": {
     "aarch64-darwin": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/t3-0.1.15-darwin-arm64.tar.gz",
-      "hash": "sha256-3yh5QOjHWyP3Zrx3EQNR4dRWmrnp5idzzE462+EAnWQ="
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16/t3-0.1.16-darwin-arm64.tar.gz",
+      "hash": "sha256-qctVo5yY59E16WbtzMIioIx926I8lQ5nMKPgRe/XFLE="
     },
     "x86_64-linux": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/t3-0.1.15-linux-x64.tar.gz",
-      "hash": "sha256-6oCRPN+2yCNhTKwRDchrMtx6n7M2nO2s6gKe8IQU56Q="
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16/t3-0.1.16-linux-x64.tar.gz",
+      "hash": "sha256-8bp+86ZAEmz9/9Mo4t28PWNKolEYmInxCyJCpIHUE8o="
     },
     "aarch64-linux": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/t3-0.1.15-linux-arm64.tar.gz",
-      "hash": "sha256-59xbuNX9AFn7yjFIEP0S5eQrZfQiJRQFnmzRuMRnABU="
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16/t3-0.1.16-linux-arm64.tar.gz",
+      "hash": "sha256-RGY9WCyVB3Tvn7FQc0nZYQLdPnH1tyiojiCs9ntEfAQ="
     }
   },
   "desktop": {
     "aarch64-darwin": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/T3-Code-0.1.15-arm64.zip",
-      "hash": "sha256-g7TmXrl0Rx1UZPQDMZ7ES3aOqklDzf13joyQuMHM6qk="
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16/T3-Code-0.1.16-arm64.zip",
+      "hash": "sha256-hypai4NJwdynX6T8HgPsDqETpNqlvXjlBPzxNSSNmRo="
     },
     "x86_64-linux": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/T3-Code-x86_64.AppImage",
-      "hash": "sha256-rgdPSRFqAxLxQnS77RQONukf0ftNP/aHlZcP6cJzM6k="
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16/T3-Code-x86_64.AppImage",
+      "hash": "sha256-oqwwCLMzUkfsCX0+CdCMr0POcYf9QPRvkw8NTkMTyN4="
     },
     "aarch64-linux": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/T3-Code-arm64.AppImage",
-      "hash": "sha256-OY10Hzxqqltus6CfzV7xKh/Aop4NeZDBo9L59U5cT78="
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16/T3-Code-arm64.AppImage",
+      "hash": "sha256-NZ+ZC/+MlWC6qtzIg8LFUk0sUBSzdnRARLTc4LPDx/k="
     }
   }
 }
